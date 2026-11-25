@@ -47,6 +47,8 @@
 		 */
 		// do_action( 'storefront_header' );
 		?>
+
+		<img class="top-logo" src="https://conversionsovereverything.com/wp-content/uploads/2026/11/coe-logo-white.png" alt="COE Logo" width="500" height="256" />
 	</header><!-- #masthead -->
 
 	<?php

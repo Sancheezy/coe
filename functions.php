@@ -92,6 +92,18 @@ function custom_order_button_text() {
     return 'Complete My Order »'; // Replace with your desired button text
 }
 
+// load custom css
+function my_theme_custom_css() {
+    wp_enqueue_style(
+        'coe-custom-style',
+        get_stylesheet_directory_uri() . '/assets/css/custom.css',
+        array(),
+        '1.0.0',
+        'all'
+    );
+}
+add_action( 'wp_enqueue_scripts', 'my_theme_custom_css' );
+
 /**
  * Note: Do not add any custom code here. Please use a custom plugin so that your customizations aren't lost during updates.
  * https://github.com/woocommerce/theme-customisations

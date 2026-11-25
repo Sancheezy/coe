@@ -7,18 +7,16 @@
 
 ?>
 
-<div id="urgency-chapter" class="limited-time-sticky test-class">
-	<!-- <p class="limited-time-copy">🚀 SPECIAL LAUNCH PRICE <span class="msrp-price">$54</span><span class="selling-price">$29</span></p> -->
+<!-- <div id="urgency-chapter" class="limited-time-sticky test-class">
 	<p class="limited-time-copy">🚨 Only <span class="msrp-price">$54</span><span class="selling-price">$29 Today</span> 🚨</p>
-</div>
+</div> -->
 
 <div id="hero-chapter" class="chapter black-bg chapter-padding">
 	<header class="col-full">
 		<h1 class="main-headline text-center white-text">Convert More of Your Existing Traffic Into  <span class="yellow-text">Paying Customers</span></h1>
-		<!-- <h3 class="sub-headline text-center white-text">Turn More of the Traffic You Already Have Into Customers.</h3> -->
-			<p class="text-center white-text" style="line-height: 1.5;">Get the direct-response templates, frameworks, and testing strategies I use to find conversion leaks, strengthen offers, and build pages designed to sell.</p>
+			<p class="text-center white-text no-margin" style="line-height: 1.5;">Get the direct-response templates, frameworks, and testing strategies I use to find conversion leaks, strengthen offers, and build pages designed to sell.</p>
 	</header>
-	<img class="full-width-img" src="https://conversionsovereverything.com/wp-content/uploads/2026/10/coe-hero-image.webp" alt="CRO Theme Image" fetchpriority="high" loading="eager" decoding="async" width="721" height="481" />
+	<img class="full-width-img" src="https://conversionsovereverything.com/wp-content/uploads/2026/11/coe-hero-2027-v2.webp" alt="CRO Theme Image" fetchpriority="high" loading="eager" decoding="async" width="786" height="656" />
 	<div class="col-full">
 		<button onclick="location.href='https://conversionsovereverything.com/checkout/?add-to-cart=176&quantity=1';" class="primary-cta">GET THE PLAYBOOK FOR $29 <span class="cta-arrow">»</span></button>
 		<div class="display-flex center">
@@ -40,7 +38,7 @@
 
 <div id="intro-chapter" class="chapter chapter-padding">
 	<div class="col-full">
-		<h2 class="text-center">Stop Guessing. Start Building Pages Around What Actually Drives Sales.</h2>
+		<h2 class="text-center chapter-headline">Stop Guessing. Start Building Pages Around What Actually Drives Sales.</h2>
 		<p>Most landing pages aren't failing because they need more traffic. They're failing because the offer isn't clear enough, the messaging doesn't create enough desire, or unnecessary friction gives visitors a reason to leave.</p>
 		
 		<p>The Direct-Response CRO Playbook gives you a repeatable system for turning more of the traffic you're already paying for into customers. It includes practical templates, frameworks and testing strategies for building stronger landing pages, offers, ads, emails and checkout experiences — all through the lens of conversion rate optimization.</p>	
@@ -69,7 +67,7 @@
 
 <div id="optimizing-chapter" class="chapter chapter-padding light-grey-bg">
 	<div class="col-full">
-		<h2 class="text-center">Your Traffic Isn’t the Problem. Your Conversion Rate Is.</h2>
+		<h2 class="text-center chapter-headline">Your Traffic Isn’t the Problem. Your Conversion Rate Is.</h2>
 		<img class="full-width-img" src="https://conversionsovereverything.com/wp-content/uploads/2026/10/cvr-bar-visual.webp" alt="CVR difference illustration" width="642" height="428" />
 
 		<p>Most landing pages aren't suffering from one catastrophic mistake. They're losing conversions through dozens of smaller problems:</p>
@@ -130,7 +128,9 @@
 </div><!-- .optimizing-chapter -->
 
 <div id="what-you-get-chapter" class="chapter chapter-padding">
-	<h2 class="text-center">Here's Exactly What You Get</h2>
+	<div class="col-full">
+		<h2 class="text-center chapter-headline">Here's Exactly What You Get</h2>
+	</div>	
 	<img class="full-width-img" src="https://conversionsovereverything.com/wp-content/uploads/2026/10/whats-inside-visual.webp" alt="CRO Playbook What's Inside" width="721" height="361" />
 	<div class="col-full">
 		<p>For only $29 you get immediate access to:</p>
@@ -201,7 +201,7 @@
 
 <div id="benefits-chapter" class="chapter chapter-padding light-grey-bg">
 	<div class="col-full">
-		<h2 class="text-center">Find the Leaks.<br />Fix the Funnel.</h2>
+		<h2 class="text-center chapter-headline">Find the Leaks.<br />Fix the Funnel.</h2>
 		<p>The Direct-Response CRO Playbook gives you the frameworks to look at any landing page, funnel, or offer and identify what could be standing between the click and the sale.</p>
 		<p>Instead of making random changes and hoping conversions improve, you'll know how to spot friction, strengthen your messaging, sharpen your offer, and prioritize the changes most likely to impact revenue.</p>
 
@@ -258,7 +258,7 @@
 
 <div id="experience-chapter" class="chapter chapter-padding">
 	<div class="col-full">
-		<h2 class="text-center">14 Years of Turning Traffic Into Revenue</h2>
+		<h2 class="text-center chapter-headline">14 Years of Turning Traffic Into Revenue</h2>
 		<p>The Direct-Response CRO Playbook was built from 14 years of hands-on experience at the intersection of eCommerce, direct-response marketing, web development, and conversion optimization.</p>
 		<p>I've helped build and optimize digital experiences supporting <strong>$250M+ in online revenue</strong>, handling as many as <strong>35,000 daily visitors</strong> and <strong>1,500 daily sales</strong>.</p>
 		<p>Along the way, I've learned that more traffic isn't always the answer. The biggest opportunities are often hiding in what happens after the click—the message, offer, page, checkout, and dozens of small decisions that determine whether a visitor becomes a customer.</p>
@@ -285,7 +285,7 @@
 
 <div id="who-is-this-for-chapter" class="chapter chapter-padding light-grey-bg">
 	<div class="col-full">
-		<h2 class="text-center">If You Sell Online,<br />This is For You</h2>
+		<h2 class="text-center chapter-headline">If You Sell Online,<br />This is For You</h2>
 		<p>Whether you’re selling your own products, managing a brand, or building funnels for clients, the playbook is designed for anyone who wants to turn more traffic into customers—and make every click work harder.</p>
 
 		<div class="display-flex">
@@ -328,7 +328,7 @@
 
 <div id="limited-time-offer-chapter" class="chapter chapter-padding">
 	<div class="col-full">
-		<h2 class="text-center">Get It Before the<br />Price Goes Up</h2>
+		<h2 class="text-center chapter-headline">Get It Before the<br />Price Goes Up</h2>
 		
 		<p>The Direct-Response CRO Playbook is available at a special introductory price—but not forever. Get instant access to 15 conversion-focused chapters that will give you a repeatable system for turning more of the traffic you're already paying for into customers. Act now before the price increases to $54.</p>
 		<img src="https://conversionsovereverything.com/wp-content/uploads/2026/10/cro-playbook-visual.webp" alt="The CRO Playbook" class="full-width-img" width="696" height="636" />
@@ -348,7 +348,7 @@
 
 <div id="risk-reversal-chapter" class="chapter chapter-padding light-grey-bg">
 	<div class="col-full">
-		<h2 class="text-center">Put It to Work for 30 Days</h2>
+		<h2 class="text-center chapter-headline">Put It to Work for 30 Days</h2>
 		<img src="https://conversionsovereverything.com/wp-content/uploads/2026/10/mbg-badge.webp" alt="Risk-Free Guarantee" class="small-img" width="450" height="450" />
 		<p>Get instant access. Explore the templates. Apply the frameworks to your pages, offers, and funnels. If you don't feel the playbook gives you practical ideas you can put to work, request a refund within 30 days and I'll give you your money back. Simply email support@dollarroger.com</p>
 		<p>No complicated process. No unnecessary questions. Just a straightforward guarantee. You take the playbook. I take the risk.</p>
@@ -363,7 +363,7 @@
 
 <div id="faq-chapter" class="chapter chapter-padding">
 	<div class="col-full">
-		<h2 class="text-center">Still Have Questions?</h2>
+		<h2 class="text-center chapter-headline">Still Have Questions?</h2>
 		<div class="accordion">
 			<input type="checkbox" id="question1" class="accordion-input" />
 			<label for="question1" class="accordion-label">Do I need marketing experience to use it?</label>
