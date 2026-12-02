@@ -12,11 +12,40 @@
 </div> -->
 
 <div id="hero-chapter" class="chapter black-bg chapter-padding">
-	<header class="col-full">
-		<h1 class="main-headline text-center white-text">Convert More of Your Existing Traffic Into  <span class="yellow-text">Paying Customers</span></h1>
-			<p class="text-center white-text no-margin" style="line-height: 1.5;">Get the direct-response templates, frameworks, and testing strategies I use to find conversion leaks, strengthen offers, and build pages designed to sell.</p>
-	</header>
-	<img class="full-width-img" src="https://conversionsovereverything.com/wp-content/uploads/2026/11/coe-hero-2027-v2.webp" alt="CRO Theme Image" fetchpriority="high" loading="eager" decoding="async" width="786" height="656" />
+	<div class="col-full">
+		<div class="display-flex">
+			<div class="left">
+				<header>
+					<!-- <h1 class="main-headline text-center white-text">Convert More of Your Existing Traffic Into  <span class="yellow-text">Paying Customers</span></h1> -->
+					<h1 class="main-headline text-center white-text">Turn More Visitors Into <span class="yellow-text">Customers</span></h1>
+					<p class="text-center white-text no-margin" style="line-height: 1.5;">Get the direct-response templates, frameworks, and testing strategies I use to build pages designed to sell.</p>
+				</header>
+
+				<div class="display-mobile">
+					<img class="full-width-img" src="https://conversionsovereverything.com/wp-content/uploads/2026/11/coe-hero-2027-v2.webp" alt="CRO Theme Image" fetchpriority="high" loading="eager" decoding="async" width="786" height="656" />
+				</div>
+
+				<button onclick="location.href='https://conversionsovereverything.com/checkout/?add-to-cart=176&quantity=1';" class="primary-cta">GET THE PLAYBOOK FOR $29 <span class="cta-arrow">»</span></button>
+				<div class="display-flex center">
+					<p class="white-text post-cta">• Instant Access</p>
+					<p class="white-text post-cta">• Money-Back Guarantee</p>
+				</div>
+				<!-- Payment Method Icons -->
+				<div class="display-flex center">
+					<img src="https://conversionsovereverything.com/wp-content/plugins/woocommerce-payments/assets/images/payment-method-icons/visa.svg?ver=ea73ff7da957e7f061a5" id="visa-icon" class="payment-icon" width="38" height="24" alt="visa icon" />
+					<img src="https://conversionsovereverything.com/wp-content/plugins/woocommerce-payments/assets/images/payment-method-icons/mastercard.svg?ver=4400aa23cc86d9f46f7b" id="mastercard-icon" class="payment-icon" width="38" height="24" alt="mastercard icon" />
+					<img src="https://conversionsovereverything.com/wp-content/plugins/woocommerce-payments/assets/images/payment-method-icons/amex.svg?ver=ed5bba89666ab8190fdc" id="amex-icon" class="payment-icon" width="38" height="24" alt="amex icon" />
+					<img src="https://conversionsovereverything.com/wp-content/plugins/woocommerce-payments/assets/images/payment-method-icons/discover.svg?ver=294a531122cb0d508a02" id="discover-icon" class="payment-icon" width="38" height="24" alt="discover icon" />
+					<img src="https://conversionsovereverything.com/wp-content/plugins/woocommerce-payments/assets/images/payment-method-icons/applepay.svg" id="applepay-icon" class="payment-icon" width="38" height="24" alt="apple pay icon" />
+					<img src="https://conversionsovereverything.com/wp-content/plugins/woocommerce-payments/assets/images/payment-method-icons/gpay.svg" id="googlepay-icon" class="payment-icon" width="38" height="24" alt="google pay icon" />
+				</div>
+			</div><!-- end left-->
+			<div class="right">
+				<img class="full-width-img" src="https://conversionsovereverything.com/wp-content/uploads/2026/11/coe-hero-2027-v2.webp" alt="CRO Theme Image" fetchpriority="high" loading="eager" decoding="async" width="786" height="656" />
+			</div><!-- end right -->
+		</div>
+	</div>	
+	
 	<div class="col-full">
 		<button onclick="location.href='https://conversionsovereverything.com/checkout/?add-to-cart=176&quantity=1';" class="primary-cta">GET THE PLAYBOOK FOR $29 <span class="cta-arrow">»</span></button>
 		<div class="display-flex center">

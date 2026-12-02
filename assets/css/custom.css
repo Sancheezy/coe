@@ -10,8 +10,14 @@ body {
   margin-bottom: 0;
   padding: 5px 0;
 }
+.display-desktop {
+    display: block;
+}
+.display-mobile {
+    display: none;
+}
 .top-logo {
-	width: 125px;
+	width: 100px;
     margin: 0 auto;
 }
 .entry-title.yoooo {
@@ -24,6 +30,7 @@ body p {
 .main-headline {
 	 font-size: 2rem;
 	 font-weight: bold;
+     text-transform: uppercase;
  }
  .chapter-headline {
 	 font-size: 1.75rem;
@@ -140,6 +147,7 @@ body p {
 	border-radius: 8px;
 	margin-bottom: 2px;
 	color: #000;
+    font-weight: bold;
 }
 .primary-cta:hover, .primary-cta:focus, .primary-cta:active {
 	background: #ccc;
@@ -266,6 +274,17 @@ body p {
 	color: #2c2d33;
 }
 /* Responsive enhancements */
+@media (max-width: 991px) {
+    .display-desktop {
+        display: none
+    }
+    .display-mobile {
+        display: block;
+    }
+    .display-flex {
+        flex-wrap: wrap;
+    }
+}
 @media (max-width: 480px) {
   .accordion-input:checked ~ .accordion-content {
     max-height: 400px;
