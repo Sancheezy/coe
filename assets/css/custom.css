@@ -284,6 +284,9 @@ body p {
     .display-flex {
         flex-wrap: wrap;
     }
+	#hero-header {
+		text-align: center;
+	}
 }
 @media (max-width: 480px) {
   .accordion-input:checked ~ .accordion-content {
@@ -294,12 +297,12 @@ body p {
   }
 }
 @media (min-width: 1024px) {
+	#hero-chapter .primary-cta {
+		width: 100%;
+	}
 	.primary-cta {
 		width: 35%;
 		margin: 0 auto;
 		display: block;
-	}
-	.full-width-img {
-		width: 45%;
 	}
 }
